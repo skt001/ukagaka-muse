@@ -2,12 +2,12 @@ NOTICE
 
 This project is licensed under the MIT License (see LICENSE), with one exception.
 
-The file base/ghost/master/satori.dll (the SHIORI "Satori", Maintenance Team
+The file kit/satori/satori.dll (the SHIORI "Satori", Maintenance Team
 edition) is third-party software and is NOT covered by the MIT License.
 It is distributed under its own license, included at
-base/ghost/master/satori_license.txt, which permits redistribution including
+kit/satori/satori_license.txt, which permits redistribution including
 bundling with a ghost, provided the license document is included.
-See base/ghost/master/README-satori.txt for version and provenance details.
+See kit/satori/README-satori.txt for version and provenance details.
 
 All other files in this repository are covered by the MIT License.
 

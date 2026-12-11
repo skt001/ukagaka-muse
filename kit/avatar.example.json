@@ -1,0 +1,12 @@
+{
+  "name": "Muse",
+  "image_path": "workspace/avatars/avatar-<id>-0.webp",
+  "video_variants": {
+    "connecting": "workspace/avatars/avatar-<id>-0-attempt-<hash>.mp4",
+    "idle": "workspace/avatars/avatar-<id>-0-attempt-<hash>.mp4",
+    "making_something": "workspace/avatars/avatar-<id>-0-making_something-attempt-<hash>.mp4",
+    "milestone_level_up": "workspace/avatars/avatar-<id>-0-milestone_level_up-attempt-<hash>.mp4",
+    "waiting_for_subagents": "workspace/avatars/avatar-<id>-0-working-attempt-<hash>.mp4",
+    "working": "workspace/avatars/avatar-<id>-0-working-attempt-<hash>.mp4"
+  }
+}

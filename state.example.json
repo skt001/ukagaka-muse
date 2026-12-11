@@ -1,0 +1,21 @@
+{
+  "note": "これは雛形です。AIはこの形の状態ファイルを自分の作業場所に作り、段階ごとに埋めてください。実際のアドレスや個人情報が入った状態ファイルはリポジトリに含めないでください。",
+  "knowledge_confirmed": false,
+  "consent": false,
+  "form": "ゴースト一式 または シェル単体",
+  "shape": "square または circle",
+  "tone": "light または dark",
+  "built_nar": "",
+  "installed_confirmed_by_user": false,
+  "network_name": "例: Tailscale",
+  "pc_address_on_network": "",
+  "execution_env_on_network": false,
+  "proxy_connect_approved": false,
+  "ssp_port_setting_done": false,
+  "test_result": "未実施 または 成功 または 失敗",
+  "test_via_proxy": false,
+  "periodic_talk_request": "",
+  "periodic_job_created": false,
+  "updates_last_applied": "",
+  "next_step": ""
+}

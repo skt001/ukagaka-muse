@@ -1,0 +1,7 @@
+# 個人の素材と生成物。リポジトリには含めない
+kit/avatar.json
+kit/avatarfile/
+kit/build/
+kit/build-plain/
+state.json
+__pycache__/
