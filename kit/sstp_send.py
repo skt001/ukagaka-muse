@@ -45,7 +45,7 @@ def escape(text: str) -> str:
     return text.replace("\\", "\\\\").replace("%", "\\%")
 
 
-def build_script(text: str, body_surface: int = 5, sys_surface: int = 11) -> str:
+def build_script(text: str, body_surface: int = 7, sys_surface: int = 11) -> str:
     prefix = (
         "\\![set,balloontimeout,0]"
         f"\\0\\b[0]\\s[{body_surface}]"
@@ -219,7 +219,7 @@ def main() -> int:
     ap.add_argument("--port", type=int, default=9801, help="既定は 9801")
     ap.add_argument("--text", default="", help="本文。--test のときは固定のテスト文になります")
     ap.add_argument("--test", action="store_true", help="短いテスト発話を送ります")
-    ap.add_argument("--body-surface", type=int, default=5, help="大きい側のサーフェス。既定は 5（微笑み）")
+    ap.add_argument("--body-surface", type=int, default=7, help="大きい側のサーフェス。既定は 7（調査中）")
     ap.add_argument("--sys-surface", type=int, default=11, help="小さい側のサーフェス。既定は 11（ランプ点灯）")
     ap.add_argument("--timeout", type=float, default=10.0, help="応答を待つ秒数。既定は 10")
     ap.add_argument("--proxy", default="", help="HTTP プロキシの URL。省略時は環境変数から自動で選びます")
