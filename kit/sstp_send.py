@@ -51,7 +51,7 @@ def build_script(text: str, body_surface: int = 7, sys_surface: int = 11) -> str
         f"\\0\\b[0]\\s[{body_surface}]"
         f"\\1\\b[0]\\s[{sys_surface}]\\0"
     )
-    return prefix + escape(text) + "\\1\\s[10]\\e"
+    return prefix + escape(text) + "\\e"
 
 
 def build_request(host: str, script: str) -> bytes:
